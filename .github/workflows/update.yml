@@ -1,4 +1,4 @@
-name: Timely ? redirect to actual mirror
+name: Timely — redirect to actual mirror
 
 on:
   workflow_dispatch:
@@ -22,7 +22,7 @@ jobs:
           cat > site/index.html <<'EOF'
           <!doctype html>
           <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-          <title>?????????? ????</title>
+          <title>Расписание ГГПК</title>
           <script>
           (function(){
             var base='https://gunglkill.github.io/timely-mirror/';
@@ -31,7 +31,7 @@ jobs:
           })();
           </script>
           <noscript><meta http-equiv="refresh" content="0;url=https://gunglkill.github.io/timely-mirror/"></noscript>
-          <a href="https://gunglkill.github.io/timely-mirror/">??????? ? ??????????? ??????????</a>
+          <a href="https://gunglkill.github.io/timely-mirror/">Перейти к актуальному расписанию</a>
           </head><body></body></html>
           EOF
           cp site/index.html site/404.html
